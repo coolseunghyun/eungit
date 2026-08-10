@@ -1,0 +1,6 @@
+{
+  "name": "사회초년생 가계부",
+  "description": "사회 초년생을 위한 통장 쪼개기, 월급 관리, 예산 및 AI 금융 프롬프트 코칭 가계부",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
